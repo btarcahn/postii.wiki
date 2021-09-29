@@ -1,3 +1,11 @@
+Quick tip 💡: check the `/config/routes.rb` file or open Shell and run
+
+````
+bin/rails resources
+````
+
+to get a list of available APIs in this project 😁.
+
 # Authentication
 
 **postii** uses a very simple JWT authentication system. While a more complicated one is in development, simply follow this document to do authentication.
@@ -31,10 +39,34 @@ DELETE `/auth/sign_out/`
 
 # API v1
 
-prefix: `/api/v1/`
 
 ## Creators
 
+### Attributes
+
+ `creator_name`, `email_address`, `sector_code`, `prefix_code`.
+
+### URI
+
+`/api/v1/creators/`
+
+available: GET, POST (equivalent to `:index`, `:create`).
+
+Params example:
+
+````
+{ "creator": { "creator_name": "guest", "email_address": "guest@postii.com", "sector_code": "aaa", "prefix_code": "abc" } }
+````
+
+`/api/v1/creators/:id`
+
+available: GET, PATCH, DESTROY (equivalent to `:show`, `:update`, `:delete`).
+
+Params example:
+
+````
+{ "creator": { "creator_name": "guest", "email_address": "guest@postii.com", "sector_code": "aaa", "prefix_code": "abc" } }
+````
 
 ## BasicPosters
 
