@@ -42,11 +42,10 @@ DELETE `/auth/sign_out/`
 
 ## Creators
 
-### Attributes
+**Attributes:** `creator_name`, `email_address`, `sector_code`, `prefix_code`.
 
- `creator_name`, `email_address`, `sector_code`, `prefix_code`.
 
-### URI
+<br>
 
 `/api/v1/creators/`
 
@@ -70,6 +69,35 @@ Params example:
 
 ## BasicPosters
 
+Attributes: "creator_id", "poster_id", "title", "description", "security_question", "security_answer", "passcode".
+
+
+<br>
+
+`/api/v1/basic_posters/`
+
+available: GET, POST (equivalent to `:index`, `:create`)
+
+Params example:
+
+````
+{ "basic_poster": {
+    "creator_id": 1,
+    "poster_id": "test12345678",
+    "title": "a test poster",
+    "description": "just a test poster",
+    "security_question": "is this a question?",
+    "security_answer": "yes, it is!",
+    "passcode": "1234
+  }
+}
+````
+
+`/api/v1/basic_posters/:id`
+
+available: GET, PATCH, DELETE (equivalent to `:show`, `:update`, `:destroy`)
+
+Params example: same as the above
 
 ## Quests
 
